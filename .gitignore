@@ -1,0 +1,69 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+env.bak/
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment & secrets
+.env
+*.env
+
+# Data (users provide their own)
+data/
+!data/sample/
+
+# Model weights
+*.ckpt
+*.keras
+*.h5
+*.pth
+*.pt
+*.pkl
+checkpoints/
+weights/
+
+# Results & logs
+results/
+logs/
+runs/
+outputs/
+*.log
+metrics/
+
+# LaTeX build artifacts (not publishing paper source)
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.toc
+*.lof
+*.lot
+*.pdf
